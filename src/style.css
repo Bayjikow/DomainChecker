@@ -111,6 +111,47 @@ h1 {
   box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
 }
 
+.panel.p-card {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  color: #111827;
+  backdrop-filter: blur(14px);
+}
+
+.panel .p-card-body {
+  padding: 1.5rem;
+}
+
+.panel .p-card-title {
+  color: #111827;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.panel .p-card-content {
+  color: #374151;
+}
+
+.input.p-inputtext {
+  background: #ffffff;
+  color: #111827;
+  border: 1px solid #cbd5e1;
+  box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.input.p-inputtext::placeholder {
+  color: #94a3b8;
+}
+
+.input.p-inputtext:enabled:hover {
+  border-color: #94a3b8;
+}
+
+.input.p-inputtext:enabled:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.14);
+}
+
 .form-row {
   display: flex;
   flex-wrap: wrap;
@@ -136,15 +177,95 @@ h1 {
   width: 100%;
 }
 
-.result {
-  background: #ffffff;
-}
-
 .result-header {
   display: flex;
   align-items: center;
   gap: 12px;
   margin-bottom: 12px;
+}
+
+.result-header .p-tag,
+.meta-chip .p-tag,
+.hero-tags .p-tag,
+.phishing-dialog .check-head .p-tag {
+  border-radius: 12px;
+  font-weight: 700;
+  border: 1px solid transparent;
+}
+
+.result-header .p-tag.p-tag-success,
+.meta-chip .p-tag.p-tag-success,
+.hero-tags .p-tag.p-tag-success,
+.phishing-dialog .check-head .p-tag.p-tag-success {
+  background: rgba(16, 185, 129, 0.14);
+  color: #047857;
+  border-color: rgba(16, 185, 129, 0.28);
+}
+
+.result-header .p-tag.p-tag-warning,
+.meta-chip .p-tag.p-tag-warning,
+.hero-tags .p-tag.p-tag-warning,
+.phishing-dialog .check-head .p-tag.p-tag-warning {
+  background: rgba(245, 158, 11, 0.16);
+  color: #b45309;
+  border-color: rgba(245, 158, 11, 0.34);
+}
+
+.result-header .p-tag.p-tag-danger,
+.meta-chip .p-tag.p-tag-danger,
+.hero-tags .p-tag.p-tag-danger,
+.phishing-dialog .check-head .p-tag.p-tag-danger {
+  background: rgba(239, 68, 68, 0.14);
+  color: #b91c1c;
+  border-color: rgba(239, 68, 68, 0.28);
+}
+
+.result-header .p-tag.p-tag-info,
+.meta-chip .p-tag.p-tag-info,
+.hero-tags .p-tag.p-tag-info,
+.phishing-dialog .check-head .p-tag.p-tag-info {
+  background: rgba(59, 130, 246, 0.14);
+  color: #1d4ed8;
+  border-color: rgba(59, 130, 246, 0.28);
+}
+
+.phishing-dialog .check-head .status-tag.status-tag-pass {
+  background: rgba(16, 185, 129, 0.14);
+  color: #047857;
+  border-color: rgba(16, 185, 129, 0.28);
+}
+
+.phishing-dialog .check-head .status-tag.status-tag-warn {
+  background: rgba(245, 158, 11, 0.16);
+  color: #b45309;
+  border-color: rgba(245, 158, 11, 0.34);
+}
+
+.phishing-dialog .check-head .status-tag.status-tag-fail {
+  background: rgba(239, 68, 68, 0.14);
+  color: #b91c1c;
+  border-color: rgba(239, 68, 68, 0.28);
+}
+
+.result .p-progressbar,
+.ml-panel .p-progressbar {
+  height: 16px;
+  border-radius: 999px;
+  background: #e5e7eb;
+  overflow: hidden;
+}
+
+.result .p-progressbar .p-progressbar-value,
+.ml-panel .p-progressbar .p-progressbar-value {
+  border-radius: 999px;
+}
+
+.result .p-progressbar .p-progressbar-value {
+  background: linear-gradient(90deg, #34d399 0%, #10b981 100%);
+}
+
+.ml-panel .p-progressbar .p-progressbar-value {
+  background: linear-gradient(90deg, #8b5cf6 0%, #6366f1 100%);
 }
 
 .probability {
@@ -189,6 +310,55 @@ h1 {
   background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
 }
 
+.reasons.p-card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(248, 250, 252, 0.96) 100%);
+}
+
+.result.p-card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(240, 249, 255, 0.96) 100%);
+}
+
+.ml-panel.p-card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(245, 243, 255, 0.96) 100%);
+}
+
+.learning-panel.p-card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(236, 253, 245, 0.96) 100%);
+}
+
+.learning-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+}
+
+.learning-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid #d1fae5;
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.learning-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6b7280;
+}
+
+.learning-stat strong {
+  font-size: 24px;
+  line-height: 1;
+  color: #065f46;
+}
+
+.tips.p-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(248, 250, 252, 0.96) 100%);
+}
+
 .tips-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -216,6 +386,46 @@ h1 {
   display: flex;
   flex-direction: column;
   gap: 16px;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+  color: #1f2937;
+}
+
+.phishing-dialog.p-dialog {
+  background: #ffffff;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.18);
+}
+
+.phishing-dialog .p-dialog-header,
+.phishing-dialog .p-dialog-footer {
+  background: #ffffff;
+  color: #111827;
+  border-color: #e5e7eb;
+}
+
+.phishing-dialog .p-dialog-title {
+  color: #111827;
+}
+
+.dialog-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.meta-chip {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  background: #f8fafc;
+}
+
+.meta-chip strong {
+  color: #111827;
+  font-size: 14px;
 }
 
 .dialog-block {
@@ -253,6 +463,18 @@ h1 {
   border: 1px solid rgba(16, 185, 129, 0.4);
 }
 
+.domain-pill.warning {
+  background: rgba(245, 158, 11, 0.12);
+  color: #b45309;
+  border: 1px solid rgba(245, 158, 11, 0.4);
+}
+
+.domain-pill.neutral {
+  background: rgba(148, 163, 184, 0.12);
+  color: #475569;
+  border: 1px solid rgba(148, 163, 184, 0.32);
+}
+
 .dialog-list {
   list-style: none;
   padding: 0;
@@ -279,6 +501,38 @@ h1 {
   background: #f97316;
 }
 
+.check-list {
+  display: grid;
+  gap: 12px;
+}
+
+.check-item {
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+}
+
+.check-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.check-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.check-detail {
+  margin: 10px 0 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #4b5563;
+}
+
 @media (max-width: 640px) {
   #app {
     padding: 32px 16px 48px;
@@ -294,6 +548,15 @@ h1 {
   }
 
   .hero-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .dialog-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .check-head {
     flex-direction: column;
     align-items: flex-start;
   }
